@@ -1,0 +1,1036 @@
+[
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_002",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_002",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.2137
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_151",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.1971
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_067",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.1959
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_172",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.1853
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_012",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 6,
+    "retrieval_score": 0.1809
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_019",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_176",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_144",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_081",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_112",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q00",
+    "query_text": "蒙古国的主要文化特征是什么？",
+    "positive_doc_id": "doc_001",
+    "negative_doc_id": "doc_174",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_001",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_001",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 1,
+    "retrieval_score": 0.2344
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_322",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.1955
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_151",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.1934
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_202",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.1901
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_082",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.1825
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_018",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_054",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_049",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_196",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_051",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q01",
+    "query_text": "内蒙古自治区传统生产方式是什么？",
+    "positive_doc_id": "doc_002",
+    "negative_doc_id": "doc_185",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_012",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_126",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.2008
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_012",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.2008
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_311",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.1671
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_031",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.1615
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_131",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 6,
+    "retrieval_score": 0.1594
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_050",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_042",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_121",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_053",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_196",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q06",
+    "query_text": "吉尔吉斯族传统节日？",
+    "positive_doc_id": "doc_011",
+    "negative_doc_id": "doc_144",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_011",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_011",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 1,
+    "retrieval_score": 0.4143
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_311",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.4126
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_126",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.4069
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_016",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.3822
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_181",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.3811
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_114",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_234",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_188",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_085",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_191",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q07",
+    "query_text": "吉尔吉斯斯坦气候特征？",
+    "positive_doc_id": "doc_012",
+    "negative_doc_id": "doc_183",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_014",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_305",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.3166
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_313",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.3021
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_015",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.2982
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_248",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.296
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_005",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 6,
+    "retrieval_score": 0.2914
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_122",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_109",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_138",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_038",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_313",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q08",
+    "query_text": "塔吉克族历史渊源？",
+    "positive_doc_id": "doc_013",
+    "negative_doc_id": "doc_089",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_013",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_016",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 1,
+    "retrieval_score": 0.3564
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_081",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.3528
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_276",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.3476
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_116",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.327
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_281",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.325
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_261",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_275",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_127",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_085",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_238",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q09",
+    "query_text": "塔吉克斯坦主要地貌？",
+    "positive_doc_id": "doc_014",
+    "negative_doc_id": "doc_196",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_159",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_082",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 1,
+    "retrieval_score": 0.1809
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_247",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.1805
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_322",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.1754
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_112",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.1737
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_012",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.1732
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_311",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_127",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_289",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_277",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_135",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q14",
+    "query_text": "卡尔梅克人历史迁徙过程？",
+    "positive_doc_id": "doc_160",
+    "negative_doc_id": "doc_301",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_028",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_161",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 1,
+    "retrieval_score": 0.1909
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_171",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.1762
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_001",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.1695
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_041",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.1691
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_286",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.1667
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_014",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_258",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_093",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_261",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_056",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q22",
+    "query_text": "东戈壁省经济特点？",
+    "positive_doc_id": "doc_027",
+    "negative_doc_id": "doc_322",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_027",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_001",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 1,
+    "retrieval_score": 0.2318
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_316",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.2207
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_111",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.2199
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_311",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.2183
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_091",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.2178
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_290",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_154",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_261",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_313",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_103",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q23",
+    "query_text": "乌兰察布市产业构成？",
+    "positive_doc_id": "doc_028",
+    "negative_doc_id": "doc_080",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_032",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_313",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 1,
+    "retrieval_score": 0.2718
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_243",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.271
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_028",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.2634
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_128",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.2602
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_043",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.259
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_104",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_187",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_159",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_124",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_030",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q26",
+    "query_text": "库苏古尔省旅游资源？",
+    "positive_doc_id": "doc_031",
+    "negative_doc_id": "doc_125",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_031",
+    "negative_type": "counterpart_trap"
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_320",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 1,
+    "retrieval_score": 0.2457
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_200",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 2,
+    "retrieval_score": 0.2293
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_015",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 3,
+    "retrieval_score": 0.2286
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_126",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 4,
+    "retrieval_score": 0.2257
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_090",
+    "negative_type": "retrieved_noise",
+    "retrieval_rank": 5,
+    "retrieval_score": 0.2254
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_282",
+    "negative_type": "random_noise"
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_292",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_042",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_045",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_250",
+    "negative_type": "support_other_entity"
+  },
+  {
+    "query_id": "q27",
+    "query_text": "兴安盟民俗文化？",
+    "positive_doc_id": "doc_032",
+    "negative_doc_id": "doc_037",
+    "negative_type": "support_other_entity"
+  }
+]

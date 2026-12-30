@@ -1,0 +1,2594 @@
+[
+  {
+    "pair_group": "pair_000_蒙古国_内蒙古自治区",
+    "positive_doc_id": "doc_001",
+    "positive_topic": "蒙古国",
+    "negative_trap_doc_id": "doc_002",
+    "negative_trap_topic": "内蒙古自治区",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_000_蒙古国_内蒙古自治区",
+    "positive_doc_id": "doc_002",
+    "positive_topic": "内蒙古自治区",
+    "negative_trap_doc_id": "doc_001",
+    "negative_trap_topic": "蒙古国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_001_喀尔喀蒙古族_察哈尔蒙古族",
+    "positive_doc_id": "doc_003",
+    "positive_topic": "喀尔喀蒙古族",
+    "negative_trap_doc_id": "doc_004",
+    "negative_trap_topic": "察哈尔蒙古族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_001_喀尔喀蒙古族_察哈尔蒙古族",
+    "positive_doc_id": "doc_004",
+    "positive_topic": "察哈尔蒙古族",
+    "negative_trap_doc_id": "doc_003",
+    "negative_trap_topic": "喀尔喀蒙古族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_002_乌兹别克族_维吾尔族",
+    "positive_doc_id": "doc_005",
+    "positive_topic": "乌兹别克族",
+    "negative_trap_doc_id": "doc_006",
+    "negative_trap_topic": "维吾尔族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_002_乌兹别克族_维吾尔族",
+    "positive_doc_id": "doc_006",
+    "positive_topic": "维吾尔族",
+    "negative_trap_doc_id": "doc_005",
+    "negative_trap_topic": "乌兹别克族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_003_乌兹别克斯坦_新疆维吾尔自治区",
+    "positive_doc_id": "doc_007",
+    "positive_topic": "乌兹别克斯坦",
+    "negative_trap_doc_id": "doc_008",
+    "negative_trap_topic": "新疆维吾尔自治区",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_003_乌兹别克斯坦_新疆维吾尔自治区",
+    "positive_doc_id": "doc_008",
+    "positive_topic": "新疆维吾尔自治区",
+    "negative_trap_doc_id": "doc_007",
+    "negative_trap_topic": "乌兹别克斯坦",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_004_哈萨克族_哈萨克斯坦",
+    "positive_doc_id": "doc_009",
+    "positive_topic": "哈萨克族",
+    "negative_trap_doc_id": "doc_010",
+    "negative_trap_topic": "哈萨克斯坦",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_004_哈萨克族_哈萨克斯坦",
+    "positive_doc_id": "doc_010",
+    "positive_topic": "哈萨克斯坦",
+    "negative_trap_doc_id": "doc_009",
+    "negative_trap_topic": "哈萨克族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_005_吉尔吉斯族_吉尔吉斯斯坦",
+    "positive_doc_id": "doc_011",
+    "positive_topic": "吉尔吉斯族",
+    "negative_trap_doc_id": "doc_012",
+    "negative_trap_topic": "吉尔吉斯斯坦",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_005_吉尔吉斯族_吉尔吉斯斯坦",
+    "positive_doc_id": "doc_012",
+    "positive_topic": "吉尔吉斯斯坦",
+    "negative_trap_doc_id": "doc_011",
+    "negative_trap_topic": "吉尔吉斯族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_006_塔吉克族_塔吉克斯坦",
+    "positive_doc_id": "doc_013",
+    "positive_topic": "塔吉克族",
+    "negative_trap_doc_id": "doc_014",
+    "negative_trap_topic": "塔吉克斯坦",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_006_塔吉克族_塔吉克斯坦",
+    "positive_doc_id": "doc_014",
+    "positive_topic": "塔吉克斯坦",
+    "negative_trap_doc_id": "doc_013",
+    "negative_trap_topic": "塔吉克族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_007_土库曼族_土库曼斯坦",
+    "positive_doc_id": "doc_015",
+    "positive_topic": "土库曼族",
+    "negative_trap_doc_id": "doc_016",
+    "negative_trap_topic": "土库曼斯坦",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_007_土库曼族_土库曼斯坦",
+    "positive_doc_id": "doc_016",
+    "positive_topic": "土库曼斯坦",
+    "negative_trap_doc_id": "doc_015",
+    "negative_trap_topic": "土库曼族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_008_布里亚特共和国_呼伦贝尔市",
+    "positive_doc_id": "doc_017",
+    "positive_topic": "布里亚特共和国",
+    "negative_trap_doc_id": "doc_018",
+    "negative_trap_topic": "呼伦贝尔市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_008_布里亚特共和国_呼伦贝尔市",
+    "positive_doc_id": "doc_018",
+    "positive_topic": "呼伦贝尔市",
+    "negative_trap_doc_id": "doc_017",
+    "negative_trap_topic": "布里亚特共和国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_009_卡尔梅克共和国_鄂尔多斯市",
+    "positive_doc_id": "doc_019",
+    "positive_topic": "卡尔梅克共和国",
+    "negative_trap_doc_id": "doc_020",
+    "negative_trap_topic": "鄂尔多斯市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_009_卡尔梅克共和国_鄂尔多斯市",
+    "positive_doc_id": "doc_020",
+    "positive_topic": "鄂尔多斯市",
+    "negative_trap_doc_id": "doc_019",
+    "negative_trap_topic": "卡尔梅克共和国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_010_图瓦共和国_阿勒泰地区",
+    "positive_doc_id": "doc_021",
+    "positive_topic": "图瓦共和国",
+    "negative_trap_doc_id": "doc_022",
+    "negative_trap_topic": "阿勒泰地区",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_010_图瓦共和国_阿勒泰地区",
+    "positive_doc_id": "doc_022",
+    "positive_topic": "阿勒泰地区",
+    "negative_trap_doc_id": "doc_021",
+    "negative_trap_topic": "图瓦共和国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_011_阿尔泰共和国_巴音郭楞蒙古自治州",
+    "positive_doc_id": "doc_023",
+    "positive_topic": "阿尔泰共和国",
+    "negative_trap_doc_id": "doc_024",
+    "negative_trap_topic": "巴音郭楞蒙古自治州",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_011_阿尔泰共和国_巴音郭楞蒙古自治州",
+    "positive_doc_id": "doc_024",
+    "positive_topic": "巴音郭楞蒙古自治州",
+    "negative_trap_doc_id": "doc_023",
+    "negative_trap_topic": "阿尔泰共和国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_012_扎布汗省_锡林郭勒盟",
+    "positive_doc_id": "doc_025",
+    "positive_topic": "扎布汗省",
+    "negative_trap_doc_id": "doc_026",
+    "negative_trap_topic": "锡林郭勒盟",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_012_扎布汗省_锡林郭勒盟",
+    "positive_doc_id": "doc_026",
+    "positive_topic": "锡林郭勒盟",
+    "negative_trap_doc_id": "doc_025",
+    "negative_trap_topic": "扎布汗省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_013_东戈壁省_乌兰察布市",
+    "positive_doc_id": "doc_027",
+    "positive_topic": "东戈壁省",
+    "negative_trap_doc_id": "doc_028",
+    "negative_trap_topic": "乌兰察布市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_013_东戈壁省_乌兰察布市",
+    "positive_doc_id": "doc_028",
+    "positive_topic": "乌兰察布市",
+    "negative_trap_doc_id": "doc_027",
+    "negative_trap_topic": "东戈壁省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_014_南戈壁省_巴彦淖尔市",
+    "positive_doc_id": "doc_029",
+    "positive_topic": "南戈壁省",
+    "negative_trap_doc_id": "doc_030",
+    "negative_trap_topic": "巴彦淖尔市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_014_南戈壁省_巴彦淖尔市",
+    "positive_doc_id": "doc_030",
+    "positive_topic": "巴彦淖尔市",
+    "negative_trap_doc_id": "doc_029",
+    "negative_trap_topic": "南戈壁省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_015_库苏古尔省_兴安盟",
+    "positive_doc_id": "doc_031",
+    "positive_topic": "库苏古尔省",
+    "negative_trap_doc_id": "doc_032",
+    "negative_trap_topic": "兴安盟",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_015_库苏古尔省_兴安盟",
+    "positive_doc_id": "doc_032",
+    "positive_topic": "兴安盟",
+    "negative_trap_doc_id": "doc_031",
+    "negative_trap_topic": "库苏古尔省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_016_后杭爱省_赤峰市",
+    "positive_doc_id": "doc_033",
+    "positive_topic": "后杭爱省",
+    "negative_trap_doc_id": "doc_034",
+    "negative_trap_topic": "赤峰市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_016_后杭爱省_赤峰市",
+    "positive_doc_id": "doc_034",
+    "positive_topic": "赤峰市",
+    "negative_trap_doc_id": "doc_033",
+    "negative_trap_topic": "后杭爱省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_017_色楞格省_通辽市",
+    "positive_doc_id": "doc_035",
+    "positive_topic": "色楞格省",
+    "negative_trap_doc_id": "doc_036",
+    "negative_trap_topic": "通辽市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_017_色楞格省_通辽市",
+    "positive_doc_id": "doc_036",
+    "positive_topic": "通辽市",
+    "negative_trap_doc_id": "doc_035",
+    "negative_trap_topic": "色楞格省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_018_鄂尔浑省_阿拉善盟",
+    "positive_doc_id": "doc_037",
+    "positive_topic": "鄂尔浑省",
+    "negative_trap_doc_id": "doc_038",
+    "negative_trap_topic": "阿拉善盟",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_018_鄂尔浑省_阿拉善盟",
+    "positive_doc_id": "doc_038",
+    "positive_topic": "阿拉善盟",
+    "negative_trap_doc_id": "doc_037",
+    "negative_trap_topic": "鄂尔浑省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_019_巴彦乌列盖省_博尔塔拉蒙古自治州",
+    "positive_doc_id": "doc_039",
+    "positive_topic": "巴彦乌列盖省",
+    "negative_trap_doc_id": "doc_040",
+    "negative_trap_topic": "博尔塔拉蒙古自治州",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_019_巴彦乌列盖省_博尔塔拉蒙古自治州",
+    "positive_doc_id": "doc_040",
+    "positive_topic": "博尔塔拉蒙古自治州",
+    "negative_trap_doc_id": "doc_039",
+    "negative_trap_topic": "巴彦乌列盖省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_020_科布多省_昌吉回族自治州",
+    "positive_doc_id": "doc_041",
+    "positive_topic": "科布多省",
+    "negative_trap_doc_id": "doc_042",
+    "negative_trap_topic": "昌吉回族自治州",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_020_科布多省_昌吉回族自治州",
+    "positive_doc_id": "doc_042",
+    "positive_topic": "昌吉回族自治州",
+    "negative_trap_doc_id": "doc_041",
+    "negative_trap_topic": "科布多省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_021_苏赫巴托尔省_海拉尔区",
+    "positive_doc_id": "doc_043",
+    "positive_topic": "苏赫巴托尔省",
+    "negative_trap_doc_id": "doc_044",
+    "negative_trap_topic": "海拉尔区",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_021_苏赫巴托尔省_海拉尔区",
+    "positive_doc_id": "doc_044",
+    "positive_topic": "海拉尔区",
+    "negative_trap_doc_id": "doc_043",
+    "negative_trap_topic": "苏赫巴托尔省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_022_肯特省_二连浩特市",
+    "positive_doc_id": "doc_045",
+    "positive_topic": "肯特省",
+    "negative_trap_doc_id": "doc_046",
+    "negative_trap_topic": "二连浩特市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_022_肯特省_二连浩特市",
+    "positive_doc_id": "doc_046",
+    "positive_topic": "二连浩特市",
+    "negative_trap_doc_id": "doc_045",
+    "negative_trap_topic": "肯特省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_023_中戈壁省_苏尼特右旗",
+    "positive_doc_id": "doc_047",
+    "positive_topic": "中戈壁省",
+    "negative_trap_doc_id": "doc_048",
+    "negative_trap_topic": "苏尼特右旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_023_中戈壁省_苏尼特右旗",
+    "positive_doc_id": "doc_048",
+    "positive_topic": "苏尼特右旗",
+    "negative_trap_doc_id": "doc_047",
+    "negative_trap_topic": "中戈壁省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_024_戈壁‑阿尔泰省_额济纳旗",
+    "positive_doc_id": "doc_049",
+    "positive_topic": "戈壁‑阿尔泰省",
+    "negative_trap_doc_id": "doc_050",
+    "negative_trap_topic": "额济纳旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_024_戈壁‑阿尔泰省_额济纳旗",
+    "positive_doc_id": "doc_050",
+    "positive_topic": "额济纳旗",
+    "negative_trap_doc_id": "doc_049",
+    "negative_trap_topic": "戈壁‑阿尔泰省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_025_布尔干省_西乌珠穆沁旗",
+    "positive_doc_id": "doc_051",
+    "positive_topic": "布尔干省",
+    "negative_trap_doc_id": "doc_052",
+    "negative_trap_topic": "西乌珠穆沁旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_025_布尔干省_西乌珠穆沁旗",
+    "positive_doc_id": "doc_052",
+    "positive_topic": "西乌珠穆沁旗",
+    "negative_trap_doc_id": "doc_051",
+    "negative_trap_topic": "布尔干省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_026_前杭爱省_东乌珠穆沁旗",
+    "positive_doc_id": "doc_053",
+    "positive_topic": "前杭爱省",
+    "negative_trap_doc_id": "doc_054",
+    "negative_trap_topic": "东乌珠穆沁旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_026_前杭爱省_东乌珠穆沁旗",
+    "positive_doc_id": "doc_054",
+    "positive_topic": "东乌珠穆沁旗",
+    "negative_trap_doc_id": "doc_053",
+    "negative_trap_topic": "前杭爱省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_027_中央省_正蓝旗",
+    "positive_doc_id": "doc_055",
+    "positive_topic": "中央省",
+    "negative_trap_doc_id": "doc_056",
+    "negative_trap_topic": "正蓝旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_027_中央省_正蓝旗",
+    "positive_doc_id": "doc_056",
+    "positive_topic": "正蓝旗",
+    "negative_trap_doc_id": "doc_055",
+    "negative_trap_topic": "中央省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_028_乌兰巴托_呼和浩特",
+    "positive_doc_id": "doc_057",
+    "positive_topic": "乌兰巴托",
+    "negative_trap_doc_id": "doc_058",
+    "negative_trap_topic": "呼和浩特",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_028_乌兰巴托_呼和浩特",
+    "positive_doc_id": "doc_058",
+    "positive_topic": "呼和浩特",
+    "negative_trap_doc_id": "doc_057",
+    "negative_trap_topic": "乌兰巴托",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_029_乌列盖_博乐市",
+    "positive_doc_id": "doc_059",
+    "positive_topic": "乌列盖",
+    "negative_trap_doc_id": "doc_060",
+    "negative_trap_topic": "博乐市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_029_乌列盖_博乐市",
+    "positive_doc_id": "doc_060",
+    "positive_topic": "博乐市",
+    "negative_trap_doc_id": "doc_059",
+    "negative_trap_topic": "乌列盖",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_030_车车尔勒格_集宁区",
+    "positive_doc_id": "doc_061",
+    "positive_topic": "车车尔勒格",
+    "negative_trap_doc_id": "doc_062",
+    "negative_trap_topic": "集宁区",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_030_车车尔勒格_集宁区",
+    "positive_doc_id": "doc_062",
+    "positive_topic": "集宁区",
+    "negative_trap_doc_id": "doc_061",
+    "negative_trap_topic": "车车尔勒格",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_031_赛音山达_锡林浩特市",
+    "positive_doc_id": "doc_063",
+    "positive_topic": "赛音山达",
+    "negative_trap_doc_id": "doc_064",
+    "negative_trap_topic": "锡林浩特市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_031_赛音山达_锡林浩特市",
+    "positive_doc_id": "doc_064",
+    "positive_topic": "锡林浩特市",
+    "negative_trap_doc_id": "doc_063",
+    "negative_trap_topic": "赛音山达",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_032_温都尔汗_阿尔山市",
+    "positive_doc_id": "doc_065",
+    "positive_topic": "温都尔汗",
+    "negative_trap_doc_id": "doc_066",
+    "negative_trap_topic": "阿尔山市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_032_温都尔汗_阿尔山市",
+    "positive_doc_id": "doc_066",
+    "positive_topic": "阿尔山市",
+    "negative_trap_doc_id": "doc_065",
+    "negative_trap_topic": "温都尔汗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_033_木伦_扎兰屯市",
+    "positive_doc_id": "doc_067",
+    "positive_topic": "木伦",
+    "negative_trap_doc_id": "doc_068",
+    "negative_trap_topic": "扎兰屯市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_033_木伦_扎兰屯市",
+    "positive_doc_id": "doc_068",
+    "positive_topic": "扎兰屯市",
+    "negative_trap_doc_id": "doc_067",
+    "negative_trap_topic": "木伦",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_034_曼德勒戈壁_四子王旗",
+    "positive_doc_id": "doc_069",
+    "positive_topic": "曼德勒戈壁",
+    "negative_trap_doc_id": "doc_070",
+    "negative_trap_topic": "四子王旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_034_曼德勒戈壁_四子王旗",
+    "positive_doc_id": "doc_070",
+    "positive_topic": "四子王旗",
+    "negative_trap_doc_id": "doc_069",
+    "negative_trap_topic": "曼德勒戈壁",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_035_哈尔和林_多伦县",
+    "positive_doc_id": "doc_071",
+    "positive_topic": "哈尔和林",
+    "negative_trap_doc_id": "doc_072",
+    "negative_trap_topic": "多伦县",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_035_哈尔和林_多伦县",
+    "positive_doc_id": "doc_072",
+    "positive_topic": "多伦县",
+    "negative_trap_doc_id": "doc_071",
+    "negative_trap_topic": "哈尔和林",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_036_阿尔拜赫雷_巴林右旗",
+    "positive_doc_id": "doc_073",
+    "positive_topic": "阿尔拜赫雷",
+    "negative_trap_doc_id": "doc_074",
+    "negative_trap_topic": "巴林右旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_036_阿尔拜赫雷_巴林右旗",
+    "positive_doc_id": "doc_074",
+    "positive_topic": "巴林右旗",
+    "negative_trap_doc_id": "doc_073",
+    "negative_trap_topic": "阿尔拜赫雷",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_037_达兰扎德嘎德_乌拉特中旗",
+    "positive_doc_id": "doc_075",
+    "positive_topic": "达兰扎德嘎德",
+    "negative_trap_doc_id": "doc_076",
+    "negative_trap_topic": "乌拉特中旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_037_达兰扎德嘎德_乌拉特中旗",
+    "positive_doc_id": "doc_076",
+    "positive_topic": "乌拉特中旗",
+    "negative_trap_doc_id": "doc_075",
+    "negative_trap_topic": "达兰扎德嘎德",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_038_巴尔_霍林郭勒市",
+    "positive_doc_id": "doc_077",
+    "positive_topic": "巴尔",
+    "negative_trap_doc_id": "doc_078",
+    "negative_trap_topic": "霍林郭勒市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_038_巴尔_霍林郭勒市",
+    "positive_doc_id": "doc_078",
+    "positive_topic": "霍林郭勒市",
+    "negative_trap_doc_id": "doc_077",
+    "negative_trap_topic": "巴尔",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_039_宗莫德_丰镇市",
+    "positive_doc_id": "doc_079",
+    "positive_topic": "宗莫德",
+    "negative_trap_doc_id": "doc_080",
+    "negative_trap_topic": "丰镇市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_039_宗莫德_丰镇市",
+    "positive_doc_id": "doc_080",
+    "positive_topic": "丰镇市",
+    "negative_trap_doc_id": "doc_079",
+    "negative_trap_topic": "宗莫德",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_040_塔什干_乌鲁木齐",
+    "positive_doc_id": "doc_081",
+    "positive_topic": "塔什干",
+    "negative_trap_doc_id": "doc_082",
+    "negative_trap_topic": "乌鲁木齐",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_040_塔什干_乌鲁木齐",
+    "positive_doc_id": "doc_082",
+    "positive_topic": "乌鲁木齐",
+    "negative_trap_doc_id": "doc_081",
+    "negative_trap_topic": "塔什干",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_041_撒马尔罕_喀什",
+    "positive_doc_id": "doc_083",
+    "positive_topic": "撒马尔罕",
+    "negative_trap_doc_id": "doc_084",
+    "negative_trap_topic": "喀什",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_041_撒马尔罕_喀什",
+    "positive_doc_id": "doc_084",
+    "positive_topic": "喀什",
+    "negative_trap_doc_id": "doc_083",
+    "negative_trap_topic": "撒马尔罕",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_042_布哈拉_和田",
+    "positive_doc_id": "doc_085",
+    "positive_topic": "布哈拉",
+    "negative_trap_doc_id": "doc_086",
+    "negative_trap_topic": "和田",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_042_布哈拉_和田",
+    "positive_doc_id": "doc_086",
+    "positive_topic": "和田",
+    "negative_trap_doc_id": "doc_085",
+    "negative_trap_topic": "布哈拉",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_043_希瓦_阿克苏",
+    "positive_doc_id": "doc_087",
+    "positive_topic": "希瓦",
+    "negative_trap_doc_id": "doc_088",
+    "negative_trap_topic": "阿克苏",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_043_希瓦_阿克苏",
+    "positive_doc_id": "doc_088",
+    "positive_topic": "阿克苏",
+    "negative_trap_doc_id": "doc_087",
+    "negative_trap_topic": "希瓦",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_044_努库斯_库尔勒",
+    "positive_doc_id": "doc_089",
+    "positive_topic": "努库斯",
+    "negative_trap_doc_id": "doc_090",
+    "negative_trap_topic": "库尔勒",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_044_努库斯_库尔勒",
+    "positive_doc_id": "doc_090",
+    "positive_topic": "库尔勒",
+    "negative_trap_doc_id": "doc_089",
+    "negative_trap_topic": "努库斯",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_045_阿拉木图_伊宁",
+    "positive_doc_id": "doc_091",
+    "positive_topic": "阿拉木图",
+    "negative_trap_doc_id": "doc_092",
+    "negative_trap_topic": "伊宁",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_045_阿拉木图_伊宁",
+    "positive_doc_id": "doc_092",
+    "positive_topic": "伊宁",
+    "negative_trap_doc_id": "doc_091",
+    "negative_trap_topic": "阿拉木图",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_046_阿斯塔纳_奎屯",
+    "positive_doc_id": "doc_093",
+    "positive_topic": "阿斯塔纳",
+    "negative_trap_doc_id": "doc_094",
+    "negative_trap_topic": "奎屯",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_046_阿斯塔纳_奎屯",
+    "positive_doc_id": "doc_094",
+    "positive_topic": "奎屯",
+    "negative_trap_doc_id": "doc_093",
+    "negative_trap_topic": "阿斯塔纳",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_047_比什凯克_乌苏",
+    "positive_doc_id": "doc_095",
+    "positive_topic": "比什凯克",
+    "negative_trap_doc_id": "doc_096",
+    "negative_trap_topic": "乌苏",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_047_比什凯克_乌苏",
+    "positive_doc_id": "doc_096",
+    "positive_topic": "乌苏",
+    "negative_trap_doc_id": "doc_095",
+    "negative_trap_topic": "比什凯克",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_048_奥什_阿图什",
+    "positive_doc_id": "doc_097",
+    "positive_topic": "奥什",
+    "negative_trap_doc_id": "doc_098",
+    "negative_trap_topic": "阿图什",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_048_奥什_阿图什",
+    "positive_doc_id": "doc_098",
+    "positive_topic": "阿图什",
+    "negative_trap_doc_id": "doc_097",
+    "negative_trap_topic": "奥什",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_049_杜尚别_莎车",
+    "positive_doc_id": "doc_099",
+    "positive_topic": "杜尚别",
+    "negative_trap_doc_id": "doc_100",
+    "negative_trap_topic": "莎车",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_049_杜尚别_莎车",
+    "positive_doc_id": "doc_100",
+    "positive_topic": "莎车",
+    "negative_trap_doc_id": "doc_099",
+    "negative_trap_topic": "杜尚别",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_050_苦盏_叶城",
+    "positive_doc_id": "doc_101",
+    "positive_topic": "苦盏",
+    "negative_trap_doc_id": "doc_102",
+    "negative_trap_topic": "叶城",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_050_苦盏_叶城",
+    "positive_doc_id": "doc_102",
+    "positive_topic": "叶城",
+    "negative_trap_doc_id": "doc_101",
+    "negative_trap_topic": "苦盏",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_051_阿什哈巴德_克拉玛依",
+    "positive_doc_id": "doc_103",
+    "positive_topic": "阿什哈巴德",
+    "negative_trap_doc_id": "doc_104",
+    "negative_trap_topic": "克拉玛依",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_051_阿什哈巴德_克拉玛依",
+    "positive_doc_id": "doc_104",
+    "positive_topic": "克拉玛依",
+    "negative_trap_doc_id": "doc_103",
+    "negative_trap_topic": "阿什哈巴德",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_052_马雷_吐鲁番",
+    "positive_doc_id": "doc_105",
+    "positive_topic": "马雷",
+    "negative_trap_doc_id": "doc_106",
+    "negative_trap_topic": "吐鲁番",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_052_马雷_吐鲁番",
+    "positive_doc_id": "doc_106",
+    "positive_topic": "吐鲁番",
+    "negative_trap_doc_id": "doc_105",
+    "negative_trap_topic": "马雷",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_053_土库曼纳巴特_哈密",
+    "positive_doc_id": "doc_107",
+    "positive_topic": "土库曼纳巴特",
+    "negative_trap_doc_id": "doc_108",
+    "negative_trap_topic": "哈密",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_053_土库曼纳巴特_哈密",
+    "positive_doc_id": "doc_108",
+    "positive_topic": "哈密",
+    "negative_trap_doc_id": "doc_107",
+    "negative_trap_topic": "土库曼纳巴特",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_054_巴库_石河子",
+    "positive_doc_id": "doc_109",
+    "positive_topic": "巴库",
+    "negative_trap_doc_id": "doc_110",
+    "negative_trap_topic": "石河子",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_054_巴库_石河子",
+    "positive_doc_id": "doc_110",
+    "positive_topic": "石河子",
+    "negative_trap_doc_id": "doc_109",
+    "negative_trap_topic": "巴库",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_055_埃里温_昌吉市",
+    "positive_doc_id": "doc_111",
+    "positive_topic": "埃里温",
+    "negative_trap_doc_id": "doc_112",
+    "negative_trap_topic": "昌吉市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_055_埃里温_昌吉市",
+    "positive_doc_id": "doc_112",
+    "positive_topic": "昌吉市",
+    "negative_trap_doc_id": "doc_111",
+    "negative_trap_topic": "埃里温",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_056_第比利斯_博乐市",
+    "positive_doc_id": "doc_113",
+    "positive_topic": "第比利斯",
+    "negative_trap_doc_id": "doc_060",
+    "negative_trap_topic": "博乐市",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_056_第比利斯_博乐市",
+    "positive_doc_id": "doc_114",
+    "positive_topic": "博乐市",
+    "negative_trap_doc_id": "doc_113",
+    "negative_trap_topic": "第比利斯",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_057_诺盖人_塔塔尔族",
+    "positive_doc_id": "doc_115",
+    "positive_topic": "诺盖人",
+    "negative_trap_doc_id": "doc_116",
+    "negative_trap_topic": "塔塔尔族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_057_诺盖人_塔塔尔族",
+    "positive_doc_id": "doc_116",
+    "positive_topic": "塔塔尔族",
+    "negative_trap_doc_id": "doc_115",
+    "negative_trap_topic": "诺盖人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_058_巴什基尔人_撒拉族",
+    "positive_doc_id": "doc_117",
+    "positive_topic": "巴什基尔人",
+    "negative_trap_doc_id": "doc_118",
+    "negative_trap_topic": "撒拉族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_058_巴什基尔人_撒拉族",
+    "positive_doc_id": "doc_118",
+    "positive_topic": "撒拉族",
+    "negative_trap_doc_id": "doc_117",
+    "negative_trap_topic": "巴什基尔人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_059_楚瓦什人_裕固族",
+    "positive_doc_id": "doc_119",
+    "positive_topic": "楚瓦什人",
+    "negative_trap_doc_id": "doc_120",
+    "negative_trap_topic": "裕固族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_059_楚瓦什人_裕固族",
+    "positive_doc_id": "doc_120",
+    "positive_topic": "裕固族",
+    "negative_trap_doc_id": "doc_119",
+    "negative_trap_topic": "楚瓦什人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_060_雅库特人_鄂伦春族",
+    "positive_doc_id": "doc_121",
+    "positive_topic": "雅库特人",
+    "negative_trap_doc_id": "doc_122",
+    "negative_trap_topic": "鄂伦春族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_060_雅库特人_鄂伦春族",
+    "positive_doc_id": "doc_122",
+    "positive_topic": "鄂伦春族",
+    "negative_trap_doc_id": "doc_121",
+    "negative_trap_topic": "雅库特人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_061_哈卡斯人_鄂温克族",
+    "positive_doc_id": "doc_123",
+    "positive_topic": "哈卡斯人",
+    "negative_trap_doc_id": "doc_124",
+    "negative_trap_topic": "鄂温克族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_061_哈卡斯人_鄂温克族",
+    "positive_doc_id": "doc_124",
+    "positive_topic": "鄂温克族",
+    "negative_trap_doc_id": "doc_123",
+    "negative_trap_topic": "哈卡斯人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_062_卡拉恰伊人_柯尔克孜族",
+    "positive_doc_id": "doc_125",
+    "positive_topic": "卡拉恰伊人",
+    "negative_trap_doc_id": "doc_126",
+    "negative_trap_topic": "柯尔克孜族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_062_卡拉恰伊人_柯尔克孜族",
+    "positive_doc_id": "doc_126",
+    "positive_topic": "柯尔克孜族",
+    "negative_trap_doc_id": "doc_125",
+    "negative_trap_topic": "卡拉恰伊人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_063_巴尔卡尔人_乌孜别克族",
+    "positive_doc_id": "doc_127",
+    "positive_topic": "巴尔卡尔人",
+    "negative_trap_doc_id": "doc_128",
+    "negative_trap_topic": "乌孜别克族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_063_巴尔卡尔人_乌孜别克族",
+    "positive_doc_id": "doc_128",
+    "positive_topic": "乌孜别克族",
+    "negative_trap_doc_id": "doc_127",
+    "negative_trap_topic": "巴尔卡尔人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_064_阿瓦尔人_东乡族",
+    "positive_doc_id": "doc_129",
+    "positive_topic": "阿瓦尔人",
+    "negative_trap_doc_id": "doc_130",
+    "negative_trap_topic": "东乡族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_064_阿瓦尔人_东乡族",
+    "positive_doc_id": "doc_130",
+    "positive_topic": "东乡族",
+    "negative_trap_doc_id": "doc_129",
+    "negative_trap_topic": "阿瓦尔人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_065_列兹金人_保安族",
+    "positive_doc_id": "doc_131",
+    "positive_topic": "列兹金人",
+    "negative_trap_doc_id": "doc_132",
+    "negative_trap_topic": "保安族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_065_列兹金人_保安族",
+    "positive_doc_id": "doc_132",
+    "positive_topic": "保安族",
+    "negative_trap_doc_id": "doc_131",
+    "negative_trap_topic": "列兹金人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_066_库梅克人_撒拉族",
+    "positive_doc_id": "doc_133",
+    "positive_topic": "库梅克人",
+    "negative_trap_doc_id": "doc_118",
+    "negative_trap_topic": "撒拉族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_066_库梅克人_撒拉族",
+    "positive_doc_id": "doc_134",
+    "positive_topic": "撒拉族",
+    "negative_trap_doc_id": "doc_133",
+    "negative_trap_topic": "库梅克人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_067_诺盖汗国_叶尔羌汗国",
+    "positive_doc_id": "doc_135",
+    "positive_topic": "诺盖汗国",
+    "negative_trap_doc_id": "doc_136",
+    "negative_trap_topic": "叶尔羌汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_067_诺盖汗国_叶尔羌汗国",
+    "positive_doc_id": "doc_136",
+    "positive_topic": "叶尔羌汗国",
+    "negative_trap_doc_id": "doc_135",
+    "negative_trap_topic": "诺盖汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_068_布哈拉汗国_准噶尔汗国",
+    "positive_doc_id": "doc_137",
+    "positive_topic": "布哈拉汗国",
+    "negative_trap_doc_id": "doc_138",
+    "negative_trap_topic": "准噶尔汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_068_布哈拉汗国_准噶尔汗国",
+    "positive_doc_id": "doc_138",
+    "positive_topic": "准噶尔汗国",
+    "negative_trap_doc_id": "doc_137",
+    "negative_trap_topic": "布哈拉汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_069_希瓦汗国_瓦剌汗国",
+    "positive_doc_id": "doc_139",
+    "positive_topic": "希瓦汗国",
+    "negative_trap_doc_id": "doc_140",
+    "negative_trap_topic": "瓦剌汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_069_希瓦汗国_瓦剌汗国",
+    "positive_doc_id": "doc_140",
+    "positive_topic": "瓦剌汗国",
+    "negative_trap_doc_id": "doc_139",
+    "negative_trap_topic": "希瓦汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_070_浩罕汗国_准噶尔部",
+    "positive_doc_id": "doc_141",
+    "positive_topic": "浩罕汗国",
+    "negative_trap_doc_id": "doc_142",
+    "negative_trap_topic": "准噶尔部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_070_浩罕汗国_准噶尔部",
+    "positive_doc_id": "doc_142",
+    "positive_topic": "准噶尔部",
+    "negative_trap_doc_id": "doc_141",
+    "negative_trap_topic": "浩罕汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_071_金帐汗国_元朝大蒙古国",
+    "positive_doc_id": "doc_143",
+    "positive_topic": "金帐汗国",
+    "negative_trap_doc_id": "doc_144",
+    "negative_trap_topic": "元朝大蒙古国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_071_金帐汗国_元朝大蒙古国",
+    "positive_doc_id": "doc_144",
+    "positive_topic": "元朝大蒙古国",
+    "negative_trap_doc_id": "doc_143",
+    "negative_trap_topic": "金帐汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_072_察合台汗国_窝阔台汗国",
+    "positive_doc_id": "doc_145",
+    "positive_topic": "察合台汗国",
+    "negative_trap_doc_id": "doc_146",
+    "negative_trap_topic": "窝阔台汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_072_察合台汗国_窝阔台汗国",
+    "positive_doc_id": "doc_146",
+    "positive_topic": "窝阔台汗国",
+    "negative_trap_doc_id": "doc_145",
+    "negative_trap_topic": "察合台汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_073_伊尔汗国_元朝岭北行省",
+    "positive_doc_id": "doc_147",
+    "positive_topic": "伊尔汗国",
+    "negative_trap_doc_id": "doc_148",
+    "negative_trap_topic": "元朝岭北行省",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_073_伊尔汗国_元朝岭北行省",
+    "positive_doc_id": "doc_148",
+    "positive_topic": "元朝岭北行省",
+    "negative_trap_doc_id": "doc_147",
+    "negative_trap_topic": "伊尔汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_074_帖木儿帝国_北元政权",
+    "positive_doc_id": "doc_149",
+    "positive_topic": "帖木儿帝国",
+    "negative_trap_doc_id": "doc_150",
+    "negative_trap_topic": "北元政权",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_074_帖木儿帝国_北元政权",
+    "positive_doc_id": "doc_150",
+    "positive_topic": "北元政权",
+    "negative_trap_doc_id": "doc_149",
+    "negative_trap_topic": "帖木儿帝国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_075_莫卧儿帝国_西域叶尔羌汗国",
+    "positive_doc_id": "doc_151",
+    "positive_topic": "莫卧儿帝国",
+    "negative_trap_doc_id": "doc_152",
+    "negative_trap_topic": "西域叶尔羌汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_075_莫卧儿帝国_西域叶尔羌汗国",
+    "positive_doc_id": "doc_152",
+    "positive_topic": "西域叶尔羌汗国",
+    "negative_trap_doc_id": "doc_151",
+    "negative_trap_topic": "莫卧儿帝国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_076_喀山汗国_瓦剌联盟",
+    "positive_doc_id": "doc_153",
+    "positive_topic": "喀山汗国",
+    "negative_trap_doc_id": "doc_154",
+    "negative_trap_topic": "瓦剌联盟",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_076_喀山汗国_瓦剌联盟",
+    "positive_doc_id": "doc_154",
+    "positive_topic": "瓦剌联盟",
+    "negative_trap_doc_id": "doc_153",
+    "negative_trap_topic": "喀山汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_077_阿斯特拉罕汗国_鞑靼部落联盟",
+    "positive_doc_id": "doc_155",
+    "positive_topic": "阿斯特拉罕汗国",
+    "negative_trap_doc_id": "doc_156",
+    "negative_trap_topic": "鞑靼部落联盟",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_077_阿斯特拉罕汗国_鞑靼部落联盟",
+    "positive_doc_id": "doc_156",
+    "positive_topic": "鞑靼部落联盟",
+    "negative_trap_doc_id": "doc_155",
+    "negative_trap_topic": "阿斯特拉罕汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_078_西伯利亚汗国_卫拉特联盟",
+    "positive_doc_id": "doc_157",
+    "positive_topic": "西伯利亚汗国",
+    "negative_trap_doc_id": "doc_158",
+    "negative_trap_topic": "卫拉特联盟",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_078_西伯利亚汗国_卫拉特联盟",
+    "positive_doc_id": "doc_158",
+    "positive_topic": "卫拉特联盟",
+    "negative_trap_doc_id": "doc_157",
+    "negative_trap_topic": "西伯利亚汗国",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_079_土尔扈特部_卡尔梅克人",
+    "positive_doc_id": "doc_159",
+    "positive_topic": "土尔扈特部",
+    "negative_trap_doc_id": "doc_160",
+    "negative_trap_topic": "卡尔梅克人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_079_土尔扈特部_卡尔梅克人",
+    "positive_doc_id": "doc_160",
+    "positive_topic": "卡尔梅克人",
+    "negative_trap_doc_id": "doc_159",
+    "negative_trap_topic": "土尔扈特部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_080_杜尔伯特部_图瓦人",
+    "positive_doc_id": "doc_161",
+    "positive_topic": "杜尔伯特部",
+    "negative_trap_doc_id": "doc_162",
+    "negative_trap_topic": "图瓦人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_080_杜尔伯特部_图瓦人",
+    "positive_doc_id": "doc_162",
+    "positive_topic": "图瓦人",
+    "negative_trap_doc_id": "doc_161",
+    "negative_trap_topic": "杜尔伯特部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_081_和硕特部_布里亚特人",
+    "positive_doc_id": "doc_163",
+    "positive_topic": "和硕特部",
+    "negative_trap_doc_id": "doc_164",
+    "negative_trap_topic": "布里亚特人",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_081_和硕特部_布里亚特人",
+    "positive_doc_id": "doc_164",
+    "positive_topic": "布里亚特人",
+    "negative_trap_doc_id": "doc_163",
+    "negative_trap_topic": "和硕特部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_082_准噶尔部_喀尔喀部",
+    "positive_doc_id": "doc_165",
+    "positive_topic": "准噶尔部",
+    "negative_trap_doc_id": "doc_166",
+    "negative_trap_topic": "喀尔喀部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_082_准噶尔部_喀尔喀部",
+    "positive_doc_id": "doc_166",
+    "positive_topic": "喀尔喀部",
+    "negative_trap_doc_id": "doc_142",
+    "negative_trap_topic": "准噶尔部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_083_察哈尔部_土谢图汗部",
+    "positive_doc_id": "doc_167",
+    "positive_topic": "察哈尔部",
+    "negative_trap_doc_id": "doc_168",
+    "negative_trap_topic": "土谢图汗部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_083_察哈尔部_土谢图汗部",
+    "positive_doc_id": "doc_168",
+    "positive_topic": "土谢图汗部",
+    "negative_trap_doc_id": "doc_167",
+    "negative_trap_topic": "察哈尔部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_084_科尔沁部_札萨克图汗部",
+    "positive_doc_id": "doc_169",
+    "positive_topic": "科尔沁部",
+    "negative_trap_doc_id": "doc_170",
+    "negative_trap_topic": "札萨克图汗部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_084_科尔沁部_札萨克图汗部",
+    "positive_doc_id": "doc_170",
+    "positive_topic": "札萨克图汗部",
+    "negative_trap_doc_id": "doc_169",
+    "negative_trap_topic": "科尔沁部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_085_鄂尔多斯部_赛音诺颜部",
+    "positive_doc_id": "doc_171",
+    "positive_topic": "鄂尔多斯部",
+    "negative_trap_doc_id": "doc_172",
+    "negative_trap_topic": "赛音诺颜部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_085_鄂尔多斯部_赛音诺颜部",
+    "positive_doc_id": "doc_172",
+    "positive_topic": "赛音诺颜部",
+    "negative_trap_doc_id": "doc_171",
+    "negative_trap_topic": "鄂尔多斯部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_086_苏尼特部_戈壁阿尔泰部落",
+    "positive_doc_id": "doc_173",
+    "positive_topic": "苏尼特部",
+    "negative_trap_doc_id": "doc_174",
+    "negative_trap_topic": "戈壁阿尔泰部落",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_086_苏尼特部_戈壁阿尔泰部落",
+    "positive_doc_id": "doc_174",
+    "positive_topic": "戈壁阿尔泰部落",
+    "negative_trap_doc_id": "doc_173",
+    "negative_trap_topic": "苏尼特部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_087_乌珠穆沁部_杭爱山部落",
+    "positive_doc_id": "doc_175",
+    "positive_topic": "乌珠穆沁部",
+    "negative_trap_doc_id": "doc_176",
+    "negative_trap_topic": "杭爱山部落",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_087_乌珠穆沁部_杭爱山部落",
+    "positive_doc_id": "doc_176",
+    "positive_topic": "杭爱山部落",
+    "negative_trap_doc_id": "doc_175",
+    "negative_trap_topic": "乌珠穆沁部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_088_阿巴嘎部_肯特山部落",
+    "positive_doc_id": "doc_177",
+    "positive_topic": "阿巴嘎部",
+    "negative_trap_doc_id": "doc_178",
+    "negative_trap_topic": "肯特山部落",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_088_阿巴嘎部_肯特山部落",
+    "positive_doc_id": "doc_178",
+    "positive_topic": "肯特山部落",
+    "negative_trap_doc_id": "doc_177",
+    "negative_trap_topic": "阿巴嘎部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_089_巴林部_色楞格河流域部族",
+    "positive_doc_id": "doc_179",
+    "positive_topic": "巴林部",
+    "negative_trap_doc_id": "doc_180",
+    "negative_trap_topic": "色楞格河流域部族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_089_巴林部_色楞格河流域部族",
+    "positive_doc_id": "doc_180",
+    "positive_topic": "色楞格河流域部族",
+    "negative_trap_doc_id": "doc_179",
+    "negative_trap_topic": "巴林部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_090_克什克腾部_鄂尔浑河部族",
+    "positive_doc_id": "doc_181",
+    "positive_topic": "克什克腾部",
+    "negative_trap_doc_id": "doc_182",
+    "negative_trap_topic": "鄂尔浑河部族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_090_克什克腾部_鄂尔浑河部族",
+    "positive_doc_id": "doc_182",
+    "positive_topic": "鄂尔浑河部族",
+    "negative_trap_doc_id": "doc_181",
+    "negative_trap_topic": "克什克腾部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_091_奈曼部_乌布苏湖周边部族",
+    "positive_doc_id": "doc_183",
+    "positive_topic": "奈曼部",
+    "negative_trap_doc_id": "doc_184",
+    "negative_trap_topic": "乌布苏湖周边部族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_091_奈曼部_乌布苏湖周边部族",
+    "positive_doc_id": "doc_184",
+    "positive_topic": "乌布苏湖周边部族",
+    "negative_trap_doc_id": "doc_183",
+    "negative_trap_topic": "奈曼部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_092_敖汉部_库苏古尔湖周边部族",
+    "positive_doc_id": "doc_185",
+    "positive_topic": "敖汉部",
+    "negative_trap_doc_id": "doc_186",
+    "negative_trap_topic": "库苏古尔湖周边部族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_092_敖汉部_库苏古尔湖周边部族",
+    "positive_doc_id": "doc_186",
+    "positive_topic": "库苏古尔湖周边部族",
+    "negative_trap_doc_id": "doc_185",
+    "negative_trap_topic": "敖汉部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_093_翁牛特部_图瓦盆地部族",
+    "positive_doc_id": "doc_187",
+    "positive_topic": "翁牛特部",
+    "negative_trap_doc_id": "doc_188",
+    "negative_trap_topic": "图瓦盆地部族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_093_翁牛特部_图瓦盆地部族",
+    "positive_doc_id": "doc_188",
+    "positive_topic": "图瓦盆地部族",
+    "negative_trap_doc_id": "doc_187",
+    "negative_trap_topic": "翁牛特部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_094_扎鲁特部_阿尔泰山区部族",
+    "positive_doc_id": "doc_189",
+    "positive_topic": "扎鲁特部",
+    "negative_trap_doc_id": "doc_190",
+    "negative_trap_topic": "阿尔泰山区部族",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_094_扎鲁特部_阿尔泰山区部族",
+    "positive_doc_id": "doc_190",
+    "positive_topic": "阿尔泰山区部族",
+    "negative_trap_doc_id": "doc_189",
+    "negative_trap_topic": "扎鲁特部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_095_阿鲁科尔沁部_东戈壁游牧集团",
+    "positive_doc_id": "doc_191",
+    "positive_topic": "阿鲁科尔沁部",
+    "negative_trap_doc_id": "doc_192",
+    "negative_trap_topic": "东戈壁游牧集团",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_095_阿鲁科尔沁部_东戈壁游牧集团",
+    "positive_doc_id": "doc_192",
+    "positive_topic": "东戈壁游牧集团",
+    "negative_trap_doc_id": "doc_191",
+    "negative_trap_topic": "阿鲁科尔沁部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_096_喀喇沁部_南戈壁游牧集团",
+    "positive_doc_id": "doc_193",
+    "positive_topic": "喀喇沁部",
+    "negative_trap_doc_id": "doc_194",
+    "negative_trap_topic": "南戈壁游牧集团",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_096_喀喇沁部_南戈壁游牧集团",
+    "positive_doc_id": "doc_194",
+    "positive_topic": "南戈壁游牧集团",
+    "negative_trap_doc_id": "doc_193",
+    "negative_trap_topic": "喀喇沁部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_097_巴林右旗_后杭爱省北部牧地",
+    "positive_doc_id": "doc_195",
+    "positive_topic": "巴林右旗",
+    "negative_trap_doc_id": "doc_196",
+    "negative_trap_topic": "后杭爱省北部牧地",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_097_巴林右旗_后杭爱省北部牧地",
+    "positive_doc_id": "doc_196",
+    "positive_topic": "后杭爱省北部牧地",
+    "negative_trap_doc_id": "doc_074",
+    "negative_trap_topic": "巴林右旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_098_巴林左旗_前杭爱省牧地",
+    "positive_doc_id": "doc_197",
+    "positive_topic": "巴林左旗",
+    "negative_trap_doc_id": "doc_198",
+    "negative_trap_topic": "前杭爱省牧地",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_098_巴林左旗_前杭爱省牧地",
+    "positive_doc_id": "doc_198",
+    "positive_topic": "前杭爱省牧地",
+    "negative_trap_doc_id": "doc_197",
+    "negative_trap_topic": "巴林左旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_099_扎兰屯_科布多城近郊",
+    "positive_doc_id": "doc_199",
+    "positive_topic": "扎兰屯",
+    "negative_trap_doc_id": "doc_200",
+    "negative_trap_topic": "科布多城近郊",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_099_扎兰屯_科布多城近郊",
+    "positive_doc_id": "doc_200",
+    "positive_topic": "科布多城近郊",
+    "negative_trap_doc_id": "doc_199",
+    "negative_trap_topic": "扎兰屯",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_100_阿尔山_乌列盖近郊",
+    "positive_doc_id": "doc_201",
+    "positive_topic": "阿尔山",
+    "negative_trap_doc_id": "doc_202",
+    "negative_trap_topic": "乌列盖近郊",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_100_阿尔山_乌列盖近郊",
+    "positive_doc_id": "doc_202",
+    "positive_topic": "乌列盖近郊",
+    "negative_trap_doc_id": "doc_201",
+    "negative_trap_topic": "阿尔山",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_101_二连浩特_赛音山达边境带",
+    "positive_doc_id": "doc_203",
+    "positive_topic": "二连浩特",
+    "negative_trap_doc_id": "doc_204",
+    "negative_trap_topic": "赛音山达边境带",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_101_二连浩特_赛音山达边境带",
+    "positive_doc_id": "doc_204",
+    "positive_topic": "赛音山达边境带",
+    "negative_trap_doc_id": "doc_203",
+    "negative_trap_topic": "二连浩特",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_102_额济纳旗_南戈壁省西部",
+    "positive_doc_id": "doc_205",
+    "positive_topic": "额济纳旗",
+    "negative_trap_doc_id": "doc_206",
+    "negative_trap_topic": "南戈壁省西部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_102_额济纳旗_南戈壁省西部",
+    "positive_doc_id": "doc_206",
+    "positive_topic": "南戈壁省西部",
+    "negative_trap_doc_id": "doc_050",
+    "negative_trap_topic": "额济纳旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_103_苏尼特右旗_中戈壁省东南",
+    "positive_doc_id": "doc_207",
+    "positive_topic": "苏尼特右旗",
+    "negative_trap_doc_id": "doc_208",
+    "negative_trap_topic": "中戈壁省东南",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_103_苏尼特右旗_中戈壁省东南",
+    "positive_doc_id": "doc_208",
+    "positive_topic": "中戈壁省东南",
+    "negative_trap_doc_id": "doc_048",
+    "negative_trap_topic": "苏尼特右旗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_104_锡林浩特_东戈壁省西北",
+    "positive_doc_id": "doc_209",
+    "positive_topic": "锡林浩特",
+    "negative_trap_doc_id": "doc_210",
+    "negative_trap_topic": "东戈壁省西北",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_104_锡林浩特_东戈壁省西北",
+    "positive_doc_id": "doc_210",
+    "positive_topic": "东戈壁省西北",
+    "negative_trap_doc_id": "doc_209",
+    "negative_trap_topic": "锡林浩特",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_105_海拉尔_色楞格省东部",
+    "positive_doc_id": "doc_211",
+    "positive_topic": "海拉尔",
+    "negative_trap_doc_id": "doc_212",
+    "negative_trap_topic": "色楞格省东部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_105_海拉尔_色楞格省东部",
+    "positive_doc_id": "doc_212",
+    "positive_topic": "色楞格省东部",
+    "negative_trap_doc_id": "doc_211",
+    "negative_trap_topic": "海拉尔",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_106_满洲里_苏赫巴托尔省北部",
+    "positive_doc_id": "doc_213",
+    "positive_topic": "满洲里",
+    "negative_trap_doc_id": "doc_214",
+    "negative_trap_topic": "苏赫巴托尔省北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_106_满洲里_苏赫巴托尔省北部",
+    "positive_doc_id": "doc_214",
+    "positive_topic": "苏赫巴托尔省北部",
+    "negative_trap_doc_id": "doc_213",
+    "negative_trap_topic": "满洲里",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_107_伊宁_阿拉木图近郊",
+    "positive_doc_id": "doc_215",
+    "positive_topic": "伊宁",
+    "negative_trap_doc_id": "doc_216",
+    "negative_trap_topic": "阿拉木图近郊",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_107_伊宁_阿拉木图近郊",
+    "positive_doc_id": "doc_216",
+    "positive_topic": "阿拉木图近郊",
+    "negative_trap_doc_id": "doc_092",
+    "negative_trap_topic": "伊宁",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_108_喀什_奥什近郊",
+    "positive_doc_id": "doc_217",
+    "positive_topic": "喀什",
+    "negative_trap_doc_id": "doc_218",
+    "negative_trap_topic": "奥什近郊",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_108_喀什_奥什近郊",
+    "positive_doc_id": "doc_218",
+    "positive_topic": "奥什近郊",
+    "negative_trap_doc_id": "doc_084",
+    "negative_trap_topic": "喀什",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_109_和田_苦盏近郊",
+    "positive_doc_id": "doc_219",
+    "positive_topic": "和田",
+    "negative_trap_doc_id": "doc_220",
+    "negative_trap_topic": "苦盏近郊",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_109_和田_苦盏近郊",
+    "positive_doc_id": "doc_220",
+    "positive_topic": "苦盏近郊",
+    "negative_trap_doc_id": "doc_086",
+    "negative_trap_topic": "和田",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_110_阿克苏_杜尚别近郊",
+    "positive_doc_id": "doc_221",
+    "positive_topic": "阿克苏",
+    "negative_trap_doc_id": "doc_222",
+    "negative_trap_topic": "杜尚别近郊",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_110_阿克苏_杜尚别近郊",
+    "positive_doc_id": "doc_222",
+    "positive_topic": "杜尚别近郊",
+    "negative_trap_doc_id": "doc_088",
+    "negative_trap_topic": "阿克苏",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_111_库尔勒_努库斯近郊",
+    "positive_doc_id": "doc_223",
+    "positive_topic": "库尔勒",
+    "negative_trap_doc_id": "doc_224",
+    "negative_trap_topic": "努库斯近郊",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_111_库尔勒_努库斯近郊",
+    "positive_doc_id": "doc_224",
+    "positive_topic": "努库斯近郊",
+    "negative_trap_doc_id": "doc_090",
+    "negative_trap_topic": "库尔勒",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_112_阿图什_比什凯克南部",
+    "positive_doc_id": "doc_225",
+    "positive_topic": "阿图什",
+    "negative_trap_doc_id": "doc_226",
+    "negative_trap_topic": "比什凯克南部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_112_阿图什_比什凯克南部",
+    "positive_doc_id": "doc_226",
+    "positive_topic": "比什凯克南部",
+    "negative_trap_doc_id": "doc_098",
+    "negative_trap_topic": "阿图什",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_113_莎车_撒马尔罕南部",
+    "positive_doc_id": "doc_227",
+    "positive_topic": "莎车",
+    "negative_trap_doc_id": "doc_228",
+    "negative_trap_topic": "撒马尔罕南部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_113_莎车_撒马尔罕南部",
+    "positive_doc_id": "doc_228",
+    "positive_topic": "撒马尔罕南部",
+    "negative_trap_doc_id": "doc_100",
+    "negative_trap_topic": "莎车",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_114_叶城_布哈拉东部",
+    "positive_doc_id": "doc_229",
+    "positive_topic": "叶城",
+    "negative_trap_doc_id": "doc_230",
+    "negative_trap_topic": "布哈拉东部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_114_叶城_布哈拉东部",
+    "positive_doc_id": "doc_230",
+    "positive_topic": "布哈拉东部",
+    "negative_trap_doc_id": "doc_102",
+    "negative_trap_topic": "叶城",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_115_吐鲁番_马雷北部",
+    "positive_doc_id": "doc_231",
+    "positive_topic": "吐鲁番",
+    "negative_trap_doc_id": "doc_232",
+    "negative_trap_topic": "马雷北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_115_吐鲁番_马雷北部",
+    "positive_doc_id": "doc_232",
+    "positive_topic": "马雷北部",
+    "negative_trap_doc_id": "doc_106",
+    "negative_trap_topic": "吐鲁番",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_116_哈密_阿什哈巴德东部",
+    "positive_doc_id": "doc_233",
+    "positive_topic": "哈密",
+    "negative_trap_doc_id": "doc_234",
+    "negative_trap_topic": "阿什哈巴德东部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_116_哈密_阿什哈巴德东部",
+    "positive_doc_id": "doc_234",
+    "positive_topic": "阿什哈巴德东部",
+    "negative_trap_doc_id": "doc_108",
+    "negative_trap_topic": "哈密",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_117_克拉玛依_土库曼纳巴特北部",
+    "positive_doc_id": "doc_235",
+    "positive_topic": "克拉玛依",
+    "negative_trap_doc_id": "doc_236",
+    "negative_trap_topic": "土库曼纳巴特北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_117_克拉玛依_土库曼纳巴特北部",
+    "positive_doc_id": "doc_236",
+    "positive_topic": "土库曼纳巴特北部",
+    "negative_trap_doc_id": "doc_104",
+    "negative_trap_topic": "克拉玛依",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_118_博乐_乌列盖东南",
+    "positive_doc_id": "doc_237",
+    "positive_topic": "博乐",
+    "negative_trap_doc_id": "doc_238",
+    "negative_trap_topic": "乌列盖东南",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_118_博乐_乌列盖东南",
+    "positive_doc_id": "doc_238",
+    "positive_topic": "乌列盖东南",
+    "negative_trap_doc_id": "doc_237",
+    "negative_trap_topic": "博乐",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_119_昌吉_塔什干东北",
+    "positive_doc_id": "doc_239",
+    "positive_topic": "昌吉",
+    "negative_trap_doc_id": "doc_240",
+    "negative_trap_topic": "塔什干东北",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_119_昌吉_塔什干东北",
+    "positive_doc_id": "doc_240",
+    "positive_topic": "塔什干东北",
+    "negative_trap_doc_id": "doc_239",
+    "negative_trap_topic": "昌吉",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_120_奎屯_阿拉木图西南",
+    "positive_doc_id": "doc_241",
+    "positive_topic": "奎屯",
+    "negative_trap_doc_id": "doc_242",
+    "negative_trap_topic": "阿拉木图西南",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_120_奎屯_阿拉木图西南",
+    "positive_doc_id": "doc_242",
+    "positive_topic": "阿拉木图西南",
+    "negative_trap_doc_id": "doc_094",
+    "negative_trap_topic": "奎屯",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_121_乌苏_比什凯克西部",
+    "positive_doc_id": "doc_243",
+    "positive_topic": "乌苏",
+    "negative_trap_doc_id": "doc_244",
+    "negative_trap_topic": "比什凯克西部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_121_乌苏_比什凯克西部",
+    "positive_doc_id": "doc_244",
+    "positive_topic": "比什凯克西部",
+    "negative_trap_doc_id": "doc_096",
+    "negative_trap_topic": "乌苏",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_122_塔城_塞米巴拉金斯克",
+    "positive_doc_id": "doc_245",
+    "positive_topic": "塔城",
+    "negative_trap_doc_id": "doc_246",
+    "negative_trap_topic": "塞米巴拉金斯克",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_122_塔城_塞米巴拉金斯克",
+    "positive_doc_id": "doc_246",
+    "positive_topic": "塞米巴拉金斯克",
+    "negative_trap_doc_id": "doc_245",
+    "negative_trap_topic": "塔城",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_123_阿勒泰_戈尔诺‑阿尔泰斯克",
+    "positive_doc_id": "doc_247",
+    "positive_topic": "阿勒泰",
+    "negative_trap_doc_id": "doc_248",
+    "negative_trap_topic": "戈尔诺‑阿尔泰斯克",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_123_阿勒泰_戈尔诺‑阿尔泰斯克",
+    "positive_doc_id": "doc_248",
+    "positive_topic": "戈尔诺‑阿尔泰斯克",
+    "negative_trap_doc_id": "doc_247",
+    "negative_trap_topic": "阿勒泰",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_124_和布克赛尔_克孜勒",
+    "positive_doc_id": "doc_249",
+    "positive_topic": "和布克赛尔",
+    "negative_trap_doc_id": "doc_250",
+    "negative_trap_topic": "克孜勒",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_124_和布克赛尔_克孜勒",
+    "positive_doc_id": "doc_250",
+    "positive_topic": "克孜勒",
+    "negative_trap_doc_id": "doc_249",
+    "negative_trap_topic": "和布克赛尔",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_125_焉耆_杜尚别以西",
+    "positive_doc_id": "doc_251",
+    "positive_topic": "焉耆",
+    "negative_trap_doc_id": "doc_252",
+    "negative_trap_topic": "杜尚别以西",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_125_焉耆_杜尚别以西",
+    "positive_doc_id": "doc_252",
+    "positive_topic": "杜尚别以西",
+    "negative_trap_doc_id": "doc_251",
+    "negative_trap_topic": "焉耆",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_126_若羌_阿什哈巴德东南",
+    "positive_doc_id": "doc_253",
+    "positive_topic": "若羌",
+    "negative_trap_doc_id": "doc_254",
+    "negative_trap_topic": "阿什哈巴德东南",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_126_若羌_阿什哈巴德东南",
+    "positive_doc_id": "doc_254",
+    "positive_topic": "阿什哈巴德东南",
+    "negative_trap_doc_id": "doc_253",
+    "negative_trap_topic": "若羌",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_127_且末_马雷东南",
+    "positive_doc_id": "doc_255",
+    "positive_topic": "且末",
+    "negative_trap_doc_id": "doc_256",
+    "negative_trap_topic": "马雷东南",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_127_且末_马雷东南",
+    "positive_doc_id": "doc_256",
+    "positive_topic": "马雷东南",
+    "negative_trap_doc_id": "doc_255",
+    "negative_trap_topic": "且末",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_128_于田_布哈拉南部",
+    "positive_doc_id": "doc_257",
+    "positive_topic": "于田",
+    "negative_trap_doc_id": "doc_258",
+    "negative_trap_topic": "布哈拉南部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_128_于田_布哈拉南部",
+    "positive_doc_id": "doc_258",
+    "positive_topic": "布哈拉南部",
+    "negative_trap_doc_id": "doc_257",
+    "negative_trap_topic": "于田",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_129_民丰_撒马尔罕东南",
+    "positive_doc_id": "doc_259",
+    "positive_topic": "民丰",
+    "negative_trap_doc_id": "doc_260",
+    "negative_trap_topic": "撒马尔罕东南",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_129_民丰_撒马尔罕东南",
+    "positive_doc_id": "doc_260",
+    "positive_topic": "撒马尔罕东南",
+    "negative_trap_doc_id": "doc_259",
+    "negative_trap_topic": "民丰",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_130_策勒_奥什南部",
+    "positive_doc_id": "doc_261",
+    "positive_topic": "策勒",
+    "negative_trap_doc_id": "doc_262",
+    "negative_trap_topic": "奥什南部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_130_策勒_奥什南部",
+    "positive_doc_id": "doc_262",
+    "positive_topic": "奥什南部",
+    "negative_trap_doc_id": "doc_261",
+    "negative_trap_topic": "策勒",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_131_洛浦_苦盏南部",
+    "positive_doc_id": "doc_263",
+    "positive_topic": "洛浦",
+    "negative_trap_doc_id": "doc_264",
+    "negative_trap_topic": "苦盏南部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_131_洛浦_苦盏南部",
+    "positive_doc_id": "doc_264",
+    "positive_topic": "苦盏南部",
+    "negative_trap_doc_id": "doc_263",
+    "negative_trap_topic": "洛浦",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_132_墨玉_努库斯南部",
+    "positive_doc_id": "doc_265",
+    "positive_topic": "墨玉",
+    "negative_trap_doc_id": "doc_266",
+    "negative_trap_topic": "努库斯南部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_132_墨玉_努库斯南部",
+    "positive_doc_id": "doc_266",
+    "positive_topic": "努库斯南部",
+    "negative_trap_doc_id": "doc_265",
+    "negative_trap_topic": "墨玉",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_133_皮山_阿斯塔纳南部",
+    "positive_doc_id": "doc_267",
+    "positive_topic": "皮山",
+    "negative_trap_doc_id": "doc_268",
+    "negative_trap_topic": "阿斯塔纳南部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_133_皮山_阿斯塔纳南部",
+    "positive_doc_id": "doc_268",
+    "positive_topic": "阿斯塔纳南部",
+    "negative_trap_doc_id": "doc_267",
+    "negative_trap_topic": "皮山",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_134_拜城_希瓦北部",
+    "positive_doc_id": "doc_269",
+    "positive_topic": "拜城",
+    "negative_trap_doc_id": "doc_270",
+    "negative_trap_topic": "希瓦北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_134_拜城_希瓦北部",
+    "positive_doc_id": "doc_270",
+    "positive_topic": "希瓦北部",
+    "negative_trap_doc_id": "doc_269",
+    "negative_trap_topic": "拜城",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_135_库车_布哈拉北部",
+    "positive_doc_id": "doc_271",
+    "positive_topic": "库车",
+    "negative_trap_doc_id": "doc_272",
+    "negative_trap_topic": "布哈拉北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_135_库车_布哈拉北部",
+    "positive_doc_id": "doc_272",
+    "positive_topic": "布哈拉北部",
+    "negative_trap_doc_id": "doc_271",
+    "negative_trap_topic": "库车",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_136_沙雅_撒马尔罕北部",
+    "positive_doc_id": "doc_273",
+    "positive_topic": "沙雅",
+    "negative_trap_doc_id": "doc_274",
+    "negative_trap_topic": "撒马尔罕北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_136_沙雅_撒马尔罕北部",
+    "positive_doc_id": "doc_274",
+    "positive_topic": "撒马尔罕北部",
+    "negative_trap_doc_id": "doc_273",
+    "negative_trap_topic": "沙雅",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_137_新和_塔什干北部",
+    "positive_doc_id": "doc_275",
+    "positive_topic": "新和",
+    "negative_trap_doc_id": "doc_276",
+    "negative_trap_topic": "塔什干北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_137_新和_塔什干北部",
+    "positive_doc_id": "doc_276",
+    "positive_topic": "塔什干北部",
+    "negative_trap_doc_id": "doc_275",
+    "negative_trap_topic": "新和",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_138_轮台_阿拉木图北部",
+    "positive_doc_id": "doc_277",
+    "positive_topic": "轮台",
+    "negative_trap_doc_id": "doc_278",
+    "negative_trap_topic": "阿拉木图北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_138_轮台_阿拉木图北部",
+    "positive_doc_id": "doc_278",
+    "positive_topic": "阿拉木图北部",
+    "negative_trap_doc_id": "doc_277",
+    "negative_trap_topic": "轮台",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_139_昭苏_比什凯克东部",
+    "positive_doc_id": "doc_279",
+    "positive_topic": "昭苏",
+    "negative_trap_doc_id": "doc_280",
+    "negative_trap_topic": "比什凯克东部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_139_昭苏_比什凯克东部",
+    "positive_doc_id": "doc_280",
+    "positive_topic": "比什凯克东部",
+    "negative_trap_doc_id": "doc_279",
+    "negative_trap_topic": "昭苏",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_140_特克斯_奥什北部",
+    "positive_doc_id": "doc_281",
+    "positive_topic": "特克斯",
+    "negative_trap_doc_id": "doc_282",
+    "negative_trap_topic": "奥什北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_140_特克斯_奥什北部",
+    "positive_doc_id": "doc_282",
+    "positive_topic": "奥什北部",
+    "negative_trap_doc_id": "doc_281",
+    "negative_trap_topic": "特克斯",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_141_巩留_苦盏北部",
+    "positive_doc_id": "doc_283",
+    "positive_topic": "巩留",
+    "negative_trap_doc_id": "doc_284",
+    "negative_trap_topic": "苦盏北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_141_巩留_苦盏北部",
+    "positive_doc_id": "doc_284",
+    "positive_topic": "苦盏北部",
+    "negative_trap_doc_id": "doc_283",
+    "negative_trap_topic": "巩留",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_142_尼勒克_杜尚别北部",
+    "positive_doc_id": "doc_285",
+    "positive_topic": "尼勒克",
+    "negative_trap_doc_id": "doc_286",
+    "negative_trap_topic": "杜尚别北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_142_尼勒克_杜尚别北部",
+    "positive_doc_id": "doc_286",
+    "positive_topic": "杜尚别北部",
+    "negative_trap_doc_id": "doc_285",
+    "negative_trap_topic": "尼勒克",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_143_新源_努库斯北部",
+    "positive_doc_id": "doc_287",
+    "positive_topic": "新源",
+    "negative_trap_doc_id": "doc_288",
+    "negative_trap_topic": "努库斯北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_143_新源_努库斯北部",
+    "positive_doc_id": "doc_288",
+    "positive_topic": "努库斯北部",
+    "negative_trap_doc_id": "doc_287",
+    "negative_trap_topic": "新源",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_144_霍城_阿斯塔纳西部",
+    "positive_doc_id": "doc_289",
+    "positive_topic": "霍城",
+    "negative_trap_doc_id": "doc_290",
+    "negative_trap_topic": "阿斯塔纳西部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_144_霍城_阿斯塔纳西部",
+    "positive_doc_id": "doc_290",
+    "positive_topic": "阿斯塔纳西部",
+    "negative_trap_doc_id": "doc_289",
+    "negative_trap_topic": "霍城",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_145_察布查尔_希瓦东部",
+    "positive_doc_id": "doc_291",
+    "positive_topic": "察布查尔",
+    "negative_trap_doc_id": "doc_292",
+    "negative_trap_topic": "希瓦东部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_145_察布查尔_希瓦东部",
+    "positive_doc_id": "doc_292",
+    "positive_topic": "希瓦东部",
+    "negative_trap_doc_id": "doc_291",
+    "negative_trap_topic": "察布查尔",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_146_温泉_土库曼纳巴特西部",
+    "positive_doc_id": "doc_293",
+    "positive_topic": "温泉",
+    "negative_trap_doc_id": "doc_294",
+    "negative_trap_topic": "土库曼纳巴特西部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_146_温泉_土库曼纳巴特西部",
+    "positive_doc_id": "doc_294",
+    "positive_topic": "土库曼纳巴特西部",
+    "negative_trap_doc_id": "doc_293",
+    "negative_trap_topic": "温泉",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_147_精河_马雷西部",
+    "positive_doc_id": "doc_295",
+    "positive_topic": "精河",
+    "negative_trap_doc_id": "doc_296",
+    "negative_trap_topic": "马雷西部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_147_精河_马雷西部",
+    "positive_doc_id": "doc_296",
+    "positive_topic": "马雷西部",
+    "negative_trap_doc_id": "doc_295",
+    "negative_trap_topic": "精河",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_148_阜康_阿什哈巴德北部",
+    "positive_doc_id": "doc_297",
+    "positive_topic": "阜康",
+    "negative_trap_doc_id": "doc_298",
+    "negative_trap_topic": "阿什哈巴德北部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_148_阜康_阿什哈巴德北部",
+    "positive_doc_id": "doc_298",
+    "positive_topic": "阿什哈巴德北部",
+    "negative_trap_doc_id": "doc_297",
+    "negative_trap_topic": "阜康",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_149_吉木萨尔_撒马尔罕西部",
+    "positive_doc_id": "doc_299",
+    "positive_topic": "吉木萨尔",
+    "negative_trap_doc_id": "doc_300",
+    "negative_trap_topic": "撒马尔罕西部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_149_吉木萨尔_撒马尔罕西部",
+    "positive_doc_id": "doc_300",
+    "positive_topic": "撒马尔罕西部",
+    "negative_trap_doc_id": "doc_299",
+    "negative_trap_topic": "吉木萨尔",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_150_奇台_布哈拉西部",
+    "positive_doc_id": "doc_301",
+    "positive_topic": "奇台",
+    "negative_trap_doc_id": "doc_302",
+    "negative_trap_topic": "布哈拉西部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_150_奇台_布哈拉西部",
+    "positive_doc_id": "doc_302",
+    "positive_topic": "布哈拉西部",
+    "negative_trap_doc_id": "doc_301",
+    "negative_trap_topic": "奇台",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_151_木垒_奥什西部",
+    "positive_doc_id": "doc_303",
+    "positive_topic": "木垒",
+    "negative_trap_doc_id": "doc_304",
+    "negative_trap_topic": "奥什西部",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_151_木垒_奥什西部",
+    "positive_doc_id": "doc_304",
+    "positive_topic": "奥什西部",
+    "negative_trap_doc_id": "doc_303",
+    "negative_trap_topic": "木垒",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_152_托木斯克_乌里雅苏台",
+    "positive_doc_id": "doc_305",
+    "positive_topic": "托木斯克",
+    "negative_trap_doc_id": "doc_306",
+    "negative_trap_topic": "乌里雅苏台",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_152_托木斯克_乌里雅苏台",
+    "positive_doc_id": "doc_306",
+    "positive_topic": "乌里雅苏台",
+    "negative_trap_doc_id": "doc_305",
+    "negative_trap_topic": "托木斯克",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_153_新西伯利亚_乔巴山",
+    "positive_doc_id": "doc_307",
+    "positive_topic": "新西伯利亚",
+    "negative_trap_doc_id": "doc_308",
+    "negative_trap_topic": "乔巴山",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_153_新西伯利亚_乔巴山",
+    "positive_doc_id": "doc_308",
+    "positive_topic": "乔巴山",
+    "negative_trap_doc_id": "doc_307",
+    "negative_trap_topic": "新西伯利亚",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_154_鄂木斯克_达兰扎德嘎德",
+    "positive_doc_id": "doc_309",
+    "positive_topic": "鄂木斯克",
+    "negative_trap_doc_id": "doc_075",
+    "negative_trap_topic": "达兰扎德嘎德",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_154_鄂木斯克_达兰扎德嘎德",
+    "positive_doc_id": "doc_310",
+    "positive_topic": "达兰扎德嘎德",
+    "negative_trap_doc_id": "doc_309",
+    "negative_trap_topic": "鄂木斯克",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_155_克拉斯诺亚尔斯克_乌兰固木",
+    "positive_doc_id": "doc_311",
+    "positive_topic": "克拉斯诺亚尔斯克",
+    "negative_trap_doc_id": "doc_312",
+    "negative_trap_topic": "乌兰固木",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_155_克拉斯诺亚尔斯克_乌兰固木",
+    "positive_doc_id": "doc_312",
+    "positive_topic": "乌兰固木",
+    "negative_trap_doc_id": "doc_311",
+    "negative_trap_topic": "克拉斯诺亚尔斯克",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_156_伊尔库茨克_苏赫巴托尔",
+    "positive_doc_id": "doc_313",
+    "positive_topic": "伊尔库茨克",
+    "negative_trap_doc_id": "doc_314",
+    "negative_trap_topic": "苏赫巴托尔",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_156_伊尔库茨克_苏赫巴托尔",
+    "positive_doc_id": "doc_314",
+    "positive_topic": "苏赫巴托尔",
+    "negative_trap_doc_id": "doc_313",
+    "negative_trap_topic": "伊尔库茨克",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_157_赤塔_温都尔汗",
+    "positive_doc_id": "doc_315",
+    "positive_topic": "赤塔",
+    "negative_trap_doc_id": "doc_065",
+    "negative_trap_topic": "温都尔汗",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_157_赤塔_温都尔汗",
+    "positive_doc_id": "doc_316",
+    "positive_topic": "温都尔汗",
+    "negative_trap_doc_id": "doc_315",
+    "negative_trap_topic": "赤塔",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_158_乌兰乌德_恰克图",
+    "positive_doc_id": "doc_317",
+    "positive_topic": "乌兰乌德",
+    "negative_trap_doc_id": "doc_318",
+    "negative_trap_topic": "恰克图",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_158_乌兰乌德_恰克图",
+    "positive_doc_id": "doc_318",
+    "positive_topic": "恰克图",
+    "negative_trap_doc_id": "doc_317",
+    "negative_trap_topic": "乌兰乌德",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_159_阿巴坎_科布多",
+    "positive_doc_id": "doc_319",
+    "positive_topic": "阿巴坎",
+    "negative_trap_doc_id": "doc_320",
+    "negative_trap_topic": "科布多",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_159_阿巴坎_科布多",
+    "positive_doc_id": "doc_320",
+    "positive_topic": "科布多",
+    "negative_trap_doc_id": "doc_319",
+    "negative_trap_topic": "阿巴坎",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_160_克孜勒_乌列盖",
+    "positive_doc_id": "doc_321",
+    "positive_topic": "克孜勒",
+    "negative_trap_doc_id": "doc_059",
+    "negative_trap_topic": "乌列盖",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_160_克孜勒_乌列盖",
+    "positive_doc_id": "doc_322",
+    "positive_topic": "乌列盖",
+    "negative_trap_doc_id": "doc_250",
+    "negative_trap_topic": "克孜勒",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_161_别斯佳赫_木伦",
+    "positive_doc_id": "doc_323",
+    "positive_topic": "别斯佳赫",
+    "negative_trap_doc_id": "doc_067",
+    "negative_trap_topic": "木伦",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  },
+  {
+    "pair_group": "pair_161_别斯佳赫_木伦",
+    "positive_doc_id": "doc_324",
+    "positive_topic": "木伦",
+    "negative_trap_doc_id": "doc_323",
+    "negative_trap_topic": "别斯佳赫",
+    "note": "正样本为目标实体，负样本为语义漂移混淆实体，用于对比学习损失"
+  }
+]

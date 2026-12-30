@@ -1,0 +1,4 @@
+﻿config,top1,recall@5,mrr,hallucination_rate,accuracy,correction_rate,abstention_rate,coverage,selective_accuracy
+baseline,0.2222,0.3333,0.2593,0.6667,0.3333,0.0000,0.0000,1.0000,0.3333
+rerank_only,0.3333,0.3333,0.3333,0.6667,0.3333,0.0000,0.0000,1.0000,0.3333
+rerank_factcheck,0.3333,0.3333,0.3333,0.3333,0.3333,0.0000,0.3333,0.6667,0.5000
